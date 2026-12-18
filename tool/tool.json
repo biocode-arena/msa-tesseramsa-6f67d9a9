@@ -1,0 +1,10 @@
+{
+  "name": "TesseraMSA",
+  "version": "0.6.0",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "protein"
+    }
+  ]
+}
